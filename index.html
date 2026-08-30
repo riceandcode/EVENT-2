@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Fest Desk — Campus Event Registration</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎟️</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="#/browse">
+    <span class="brand-mark">🎟</span>
+    <span class="brand-name">Fest Desk</span>
+  </a>
+  <nav class="topnav">
+    <a href="#/browse" data-route="browse">Browse Events</a>
+    <a href="#/my-registrations" data-route="my-registrations">My Slips</a>
+    <a href="#/admin" data-route="admin">Organizer Desk</a>
+  </nav>
+</header>
+
+<div id="ticker" class="ticker"></div>
+
+<main id="app"></main>
+
+<footer class="footer">
+  <p>Fest Desk — a campus event discovery &amp; registration demo. Built for CA1 · Event data is seeded/demo content inspired by categories of campus happenings, not live university data.</p>
+</footer>
+
+<div id="toast-root"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
