@@ -50,7 +50,7 @@ not scraped live data.
 ## Project structure
 
 ```
-campus-events/
+EVENT-2/
 ├── index.html     # app shell + routing container
 ├── style.css      # all styling (festival-poster visual theme)
 ├── app.js         # routing, seed data, registration logic, admin logic
@@ -62,7 +62,7 @@ campus-events/
 No build tools needed. Just serve the folder:
 
 ```bash
-cd campus-events
+cd EVENT-2
 python3 -m http.server 8000
 # then open http://localhost:8000
 ```
@@ -79,7 +79,7 @@ browsers, since there's no server-side code.)
    git add .
    git commit -m "Fest Desk: campus event management & registration portal"
    git branch -M main
-   git remote add origin https://github.com/<your-username>/<repo-name>.git
+   git remote add origin https://github.com/riceandcode/EVENT-2.git
    git push -u origin main
    ```
 2. In the repo, go to **Settings → Pages**.
